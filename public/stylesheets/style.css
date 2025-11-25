@@ -1,0 +1,13 @@
+.tag{
+    color: rgb(17, 48, 98);
+}
+
+.button{
+   background-color: orangered;
+   border-radius: 25px;
+   width: 90px;
+   height: 33px;
+   justify-content: center;
+    margin-left: 70px;
+    margin-top: 20px;
+}
